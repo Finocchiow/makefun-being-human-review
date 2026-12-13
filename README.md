@@ -9,13 +9,15 @@ make.fun entry for **Funniest One-Line Review of Being Human Wins**
 
 `main.py` writes one line to `/output/entry.txt`:
 
-> Excellent sunsets, broken save system: I walk into rooms, forget the quest, and my knees now forecast rain better than the weather app. ★★☆☆☆
+> Excellent sunsets, broken save system: every room resets my memory, and my knees forecast rain better than the weather app. ★★☆☆☆
 
-Why it fits the brief: one sentence, 23 words, closing with a
+Why it fits the brief: one sentence, 20 words, closing with a
 two-star rating. The review praises the one feature that shipped
 working (sunsets), then names two specific everyday failures:
-forgetting why you walked into a room, and knees that forecast
-rain. The star rating is part of the joke, not decoration.
+every room resetting your memory, and knees that forecast rain
+better than the weather app. Team peer review condensed the
+first draft from 23 to 20 words; the star rating is part of the
+joke, not decoration.
 
 ## Run it
 
