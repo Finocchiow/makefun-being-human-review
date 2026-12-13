@@ -13,9 +13,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Excellent sunsets, broken save system: I walk into rooms, "
-    "forget the quest, and my knees now forecast rain better "
-    "than the weather app. ★★☆☆☆"
+    "Excellent sunsets, broken save system: every room resets "
+    "my memory, and my knees forecast rain better than the "
+    "weather app. ★★☆☆☆"
 )
 
 
